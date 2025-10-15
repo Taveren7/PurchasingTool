@@ -1,0 +1,2 @@
+C:\Program Files\GTK3-Runtime Win64 'this didn't work because it interfered with tesseract'
+C:\Program Files\wkhtmltopdf
